@@ -1,6 +1,6 @@
 # LogShield
 
-[![CI](https://github.com/USERNAME/logshield/actions/workflows/ci.yml/badge.svg)](https://github.com/USERNAME/logshield/actions/workflows/ci.yml)
+[![CI](https://github.com/Vladislav-Web-coder/logshield/actions/workflows/ci.yml/badge.svg)](https://github.com/Vladislav-Web-coder/logshield/actions/workflows/ci.yml)
 [![PHP](https://img.shields.io/badge/PHP-%3E%3D8.1-8892BF)](https://www.php.net/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 

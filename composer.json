@@ -5,8 +5,8 @@
     "license": "MIT",
     "keywords": ["security", "logging", "dlp", "pci-dss", "gdpr", "152-fz", "pii", "masking", "encryption", "integrity"],
     "support": {
-        "issues": "https://github.com/USERNAME/logshield/issues",
-        "source": "https://github.com/USERNAME/logshield"
+        "issues": "https://github.com/Vladislav-Web-coder/logshield/issues",
+        "source": "https://github.com/Vladislav-Web-coder/logshield"
     },
     "require": {
         "php": ">=8.1",
