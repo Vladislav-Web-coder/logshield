@@ -1,0 +1,51 @@
+{
+    "name": "logshield/logshield",
+    "description": "Программно-аппаратное средство защиты конфиденциальных данных в логах веб-приложений на PHP: многоуровневая детекция, маскирование, AES-256-GCM (AES-NI), пер-узловые HMAC-цепочки целостности, сменяемые корни доверия (TPM 2.0, Vault, KMS)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["security", "logging", "dlp", "pci-dss", "gdpr", "152-fz", "pii", "masking", "encryption", "integrity"],
+    "support": {
+        "issues": "https://github.com/USERNAME/logshield/issues",
+        "source": "https://github.com/USERNAME/logshield"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-openssl": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "psr/log": "^3.0",
+        "monolog/monolog": "^2.0 || ^3.0"
+    },
+    "suggest": {
+        "monolog/monolog": "Интеграция с Laravel/Symfony (MonologHandler)",
+        "psr/log": "Прямая реализация Psr\\Log\\LoggerInterface",
+        "ext-curl": "Бэкенды Vault и облачных KMS",
+        "illuminate/support": "Адаптер Laravel 12.x/13.x (LogShieldServiceProvider)",
+        "symfony/config": "Адаптер Symfony 8.1/8.2 (LogShieldBundle)",
+        "symfony/http-kernel": "Бандл Symfony (LogShieldBundle)",
+        "yiisoft/log": "Адаптер Yii 3 (LogShieldTarget)",
+        "yiisoft/yii2": "Адаптер Yii 2.0.55 (LogShield\\Integration\\Yii2\\LogShieldTarget)"
+    },
+    "autoload": {
+        "psr-4": {
+            "LogShield\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LogShield\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php",
+        "bench": "php bench/benchmark.php",
+        "bench:diff": "php bench/before_after.php",
+        "demo": "php examples/demo.php",
+        "demo:tamper": "php examples/demo_tamper.php"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
